@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/kunals1281/Leetcode-Questions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/kunals1281/Leetcode-Questions/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/kunals1281/Leetcode-Questions/tree/master/3908-valid-digit-number) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/kunals1281/Leetcode-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Enumeration
 |  |
 | ------- |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/kunals1281/Leetcode-Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/kunals1281/Leetcode-Questions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3074-apple-redistribution-into-boxes](https://github.com/kunals1281/Leetcode-Questions/tree/master/3074-apple-redistribution-into-boxes) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/kunals1281/Leetcode-Questions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Combinatorics
 |  |
 | ------- |
