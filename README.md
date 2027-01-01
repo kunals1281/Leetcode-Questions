@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/kunals1281/Leetcode-Questions/tree/master/0832-flipping-an-image) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kunals1281/Leetcode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/kunals1281/Leetcode-Questions/tree/master/2396-strictly-palindromic-number) |
+| [3794-reverse-string-prefix](https://github.com/kunals1281/Leetcode-Questions/tree/master/3794-reverse-string-prefix) |
 ## Geometry
 |  |
 | ------- |
@@ -430,5 +431,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kunals1281/Leetcode-Questions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/kunals1281/Leetcode-Questions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/kunals1281/Leetcode-Questions/tree/master/3110-score-of-a-string) |
+| [3794-reverse-string-prefix](https://github.com/kunals1281/Leetcode-Questions/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/kunals1281/Leetcode-Questions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
